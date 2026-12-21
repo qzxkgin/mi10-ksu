@@ -1,0 +1,14 @@
+# 固件、镜像与工具都不入库
+firmware/
+stock/
+kernel/
+tools/
+apk/
+*.img
+*.apk
+*.zip
+*.exe
+
+# 系统杂项
+.DS_Store
+Thumbs.db
